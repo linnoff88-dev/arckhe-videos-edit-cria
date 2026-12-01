@@ -20,7 +20,7 @@ Este repo vive na conta GitHub **`linnoff88-dev`**.
 - `doc/` — **gitignored**, materiais de referência nêo publicáveis (originais
   em espanhol, arquivos com autoria) — nunca commitar.
 - `guia/index.html` — landing + guia de uso (`projetos-landing-guia`), publicado
-  em `https://linnoff88-dev.github.io/arckhe-/guia/`.
+  em `https://linnoff88-dev.github.io/arckhe-videos-edit-cria/guia/`.
 - `capa/capa.png` — capa oficial do catálogo (convençêo `<url>/capa/capa.png`).
 
 ## Deploy = sempre via git
