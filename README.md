@@ -1,4 +1,4 @@
-[![arckhe-videos-edit-cria — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videos-edit-cria/)
+[![arckhe-videos-edit-cria — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videos-edit-cria/guia/)
 
 # Forja Reel — a skill
 
@@ -11,7 +11,7 @@ O arquivo pronto para o Claude Code está em [`download/forja-reel.skill`](downl
 Landing + guia passo a passo em [`guia/`](guia/) — publicado em [https://linnoff88-dev.github.io/arckhe-videos-edit-cria/guia/](https://linnoff88-dev.github.io/arckhe-videos-edit-cria/guia/).
 
 ## Quer aprender a fundo?
-O curso completo (4 trilhas, navegável) vive em [linnoff88-dev/videos-edit-curso](https://linnoff88-dev.github.io/arckhe-videos-edit-cria/).
+O curso completo (4 trilhas, navegável) vive em [linnoff88-dev/videos-edit-curso](https://linnoff88-dev.github.io/arckhe-videos-edit-cria/guia/).
 
 ---
-Feito para a comunidade · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-videos-edit-cria)
+Feito para a comunidade · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-videos-edit-cria/guia/)
